@@ -1,14 +1,14 @@
 # Neuroplastic — Epistemic Monograph Studio & Cognitive Depth Reader
 
-**Live website:** [https://bruce12-glitch.github.io/Neuroplastic/](https://bruce12-glitch.github.io/Neuroplastic/)
+**Live website:** [https://bruce12-glitch.github.io/Neuroplastic.blogs/](https://bruce12-glitch.github.io/Neuroplastic.blogs/)
 
-**Latest original Psychology essay:** [The Chaos Theory of Life — How a $2.06 Gift and a Postal Mix-Up Can Rewrite Your Destiny](https://bruce12-glitch.github.io/Neuroplastic/?essay=the-chaos-theory-of-life)
+**Latest original Psychology essay:** [The Chaos Theory of Life — How a $2.06 Gift and a Postal Mix-Up Can Rewrite Your Destiny](https://bruce12-glitch.github.io/Neuroplastic.blogs/?essay=the-chaos-theory-of-life)
 
-**Latest original Psychoanalysis essay:** [The Oedipal Project — Freud, Becker, and the Search for Immortality](https://bruce12-glitch.github.io/Neuroplastic/?essay=the-oedipal-project)
+**Latest original Psychoanalysis essay:** [The Oedipal Project — Freud, Becker, and the Search for Immortality](https://bruce12-glitch.github.io/Neuroplastic.blogs/?essay=the-oedipal-project)
 
-**Latest original Philosophy essay:** [The Internal Generative Mind — On Aquinas, Anselm, and the Dream Sovereign](https://bruce12-glitch.github.io/Neuroplastic/?essay=the-internal-generative-mind)
+**Latest original Philosophy essay:** [The Internal Generative Mind — On Aquinas, Anselm, and the Dream Sovereign](https://bruce12-glitch.github.io/Neuroplastic.blogs/?essay=the-internal-generative-mind)
 
-**Previously:** [The Dreaming Sovereign — On Descartes and the Solipsistic Void](https://bruce12-glitch.github.io/Neuroplastic/?essay=the-dreaming-sovereign)
+**Previously:** [The Dreaming Sovereign — On Descartes and the Solipsistic Void](https://bruce12-glitch.github.io/Neuroplastic.blogs/?essay=the-dreaming-sovereign)
 
 **Neuroplastic** is an interactive digital garden, monograph publishing studio, and dialectical discourse platform built for cross-disciplinary inquiry across **World View**, **Psychology**, **Philosophy**, **AI Research**, **Psychoanalysis**, and **Finance**.
 
